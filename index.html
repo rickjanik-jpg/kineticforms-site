@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetic Forms | Custom 3D printed organizers for car and home</title>
+<meta name="description" content="Custom-fit console trays, cup holder inserts and everyday organizers, 3D printed in North Liberty, Iowa. Shop on Etsy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f12;--panel:#181a1f;--line:#2a2d34;--text:#f2f2f0;--muted:#a9adb5;--accent:#ff5a1f;--accent2:#ff7a45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Barlow',system-ui,sans-serif;line-height:1.5}
+a{color:var(--accent2)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.cond{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+.logo{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:30px;letter-spacing:.08em;text-transform:uppercase}
+.logo span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+nav a.l{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+nav a.l:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--accent);color:#0e0f12;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:3px;font-size:20px;padding:12px 28px}
+.btn:hover{background:var(--accent2)}
+.btn.ghost{background:transparent;color:var(--text);border:2px solid #3a3e47;padding:10px 26px}
+.btn.ghost:hover{border-color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero .copy{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(48px,8vw,92px);line-height:.92;text-transform:uppercase;text-wrap:balance}
+.lede{margin:0;font-size:19px;max-width:520px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .pic{flex:1 1 380px;min-width:0}
+.ph{position:relative;background:var(--panel);overflow:hidden;border-radius:4px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero .ph{aspect-ratio:1/1;box-shadow:16px 16px 0 var(--accent);margin-right:16px;margin-bottom:16px}
+.stats{background:var(--accent);color:#0e0f12}
+.stats .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;padding-top:18px;padding-bottom:18px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.06em}
+h2{margin:0 0 24px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(36px,5vw,52px);text-transform:uppercase}
+section{padding-top:64px}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:32px;display:flex;flex-wrap:wrap;gap:40px}
+.feat .gal{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.feat .gal .big{aspect-ratio:1/1}
+.feat .gal .two{display:flex;gap:12px}
+.feat .gal .two .ph{flex:1;aspect-ratio:1/1}
+.feat .info{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.feat h2{margin:0;font-size:clamp(34px,4.4vw,50px);line-height:.98}
+.feat p{margin:0;font-size:17px;color:var(--muted)}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{flex:0 0 110px;color:var(--muted)}
+dd{margin:0;flex:1}
+.buy{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.bigprice{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:46px}
+.list{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;text-decoration:none;color:var(--text)}
+.row:hover{border-color:var(--accent)}
+.row .ph{flex:0 1 260px;width:260px;max-width:100%;aspect-ratio:5/4}
+.rt{flex:1 1 300px;min-width:0}
+.rt h3{margin:0 0 8px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:28px;line-height:1.05;text-transform:uppercase}
+.rt p{margin:0;font-size:16px;color:var(--muted)}
+.rp{display:flex;flex-direction:column;gap:6px;padding-right:8px}
+.price{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:34px}
+.view{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+.reviews{display:flex;flex-wrap:wrap;gap:20px}
+figure{flex:1 1 300px;min-width:0;margin:0;border-top:4px solid var(--accent);background:var(--panel);padding:24px;display:flex;flex-direction:column;gap:12px}
+blockquote{margin:0;font-size:19px}
+figcaption{font-size:14px;color:var(--muted)}
+.band{background:var(--accent);color:#0e0f12;margin-top:64px}
+.band .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:48px;padding-bottom:48px}
+.band h2{margin:0;font-size:clamp(34px,4.5vw,48px);line-height:1;max-width:620px}
+.band .btn{background:#0e0f12;color:var(--text)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:26px;padding-bottom:26px}
+@media (max-width:600px){.feat{padding:20px}.row .ph{flex-basis:100%;width:100%}dt{flex-basis:80px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><span>Kinetic</span> Forms</div>
+    <nav aria-label="Main">
+      <a class="l" href="#vehicle">Vehicle</a>
+      <a class="l" href="#home">Home</a>
+      <a class="btn" href="https://www.etsy.com/shop/KineticForms" target="_blank" rel="noopener">Shop on Etsy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="copy">
+    <div class="eyebrow">Printed to order in Iowa</div>
+    <h1>Built to fit. Made for the daily drive.</h1>
+    <p class="lede">Custom-fit console trays, cup holder inserts and everyday organizers. Tailored plastic solutions for car and home.</p>
+    <div class="cta">
+      <a class="btn" href="https://www.etsy.com/shop/KineticForms" target="_blank" rel="noopener">Shop on Etsy</a>
+      <a class="btn ghost" href="#featured">Prado 250 tray</a>
+    </div>
+  </div>
+  <div class="pic"><div class="ph"><img src="images/tray.jpg" alt="Console organizer tray for the Toyota Land Cruiser Prado 250 and Lexus GX550" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/316478/7859596428/il_794xN.7859596428_dk6j.jpg'"></div></div>
+</div>
+
+<div class="stats"><div class="wrap"><span>5.0 rated on Etsy</span><span>31 sales</span><span>Made in Iowa</span><span>30-day returns on the Prado tray</span></div></div>
+
+<section id="featured"><div class="wrap">
+  <div class="feat">
+    <div class="gal">
+      <div class="ph big"><img src="images/tray-console.jpg" alt="Factory cool box console in the Prado 250" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/7a6223/7859597192/il_794xN.7859597192_p43s.jpg'"></div>
+      <div class="two">
+        <div class="ph"><img src="images/tray-install.jpg" alt="Installs in seconds: open the lid, drop it in, load it up" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/f3679b/8889741473/il_794xN.8889741473_jrp6.jpg'"></div>
+        <div class="ph"><img src="images/tray-why.jpg" alt="Why owners buy the tray" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/b92694/8841964032/il_794xN.8841964032_bobi.jpg'"></div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="eyebrow">Best seller</div>
+      <h2>Console organizer tray for the Prado 250 and GX550</h2>
+      <p>A drop-in organization layer over the factory cool box. Phone, wallet, sunglasses and keys on top, cold drinks still underneath.</p>
+      <dl>
+        <div><dt>Fits</dt><dd>2024 to 2026 Land Cruiser (Prado 250) and Lexus GX 550 with the factory cool box</dd></div>
+        <div><dt>Material</dt><dd>Heat-resistant ABS, 3D printed</dd></div>
+        <div><dt>Install</dt><dd>Open the lid, drop it in. No tools.</dd></div>
+        <div><dt>Returns</dt><dd>30 days</dd></div>
+      </dl>
+      <div class="buy"><span class="bigprice">$15.99</span><a class="btn" href="https://www.etsy.com/listing/4480226720" target="_blank" rel="noopener">Buy on Etsy</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="vehicle"><div class="wrap">
+  <h2>For your vehicle</h2>
+  <div class="list">
+      <a class="row" href="https://www.etsy.com/listing/4494528253" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/tesla.jpg" alt="Tesla Model 3 and Model Y console tray (pre-2024)" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/ea437a/7999296633/il_794xN.7999296633_bdls.jpg'"></div>
+        <div class="rt"><h3>Tesla Model 3 and Model Y console tray (pre-2024)</h3><p>Organizer tray for the center console storage compartment. Keeps charging cables and small items sorted.</p></div>
+        <div class="rp"><span class="price">$7.99</span><span class="view">View on Etsy</span></div>
+      </a>
+      <a class="row" href="https://www.etsy.com/listing/4524556436" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/rav4.jpg" alt="Toyota RAV4 center console tray" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/cb6d8f/8203130833/il_794xN.8203130833_o37a.jpg'"></div>
+        <div class="rt"><h3>Toyota RAV4 center console tray</h3><p>Triangle-pattern tray that holds keys, gum and a flashlight in the center console.</p></div>
+        <div class="rp"><span class="price">$12.99</span><span class="view">View on Etsy</span></div>
+      </a>
+      <a class="row" href="https://www.etsy.com/listing/4544188420" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/mug-expander.jpg" alt="Car cup holder expander for mugs with handles" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/e2ccba/8346544055/il_794xN.8346544055_8gfl.jpg'"></div>
+        <div class="rt"><h3>Car cup holder expander for mugs with handles</h3><p>Lets a handled coffee mug sit securely in a standard cup holder.</p></div>
+        <div class="rp"><span class="price">$6.99</span><span class="view">View on Etsy</span></div>
+      </a>
+      <a class="row" href="https://www.etsy.com/listing/4496399617" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/skinny-can.jpg" alt="Anti-spill skinny can cup holder insert" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/dd1915/7963518876/il_794xN.7963518876_cpga.jpg'"></div>
+        <div class="rt"><h3>Anti-spill skinny can cup holder insert</h3><p>Holds 12 oz to 20 oz slim cans upright in the car cup holder.</p></div>
+        <div class="rp"><span class="price">$6.99</span><span class="view">View on Etsy</span></div>
+      </a>
+  </div>
+</div></section>
+
+<section id="home"><div class="wrap">
+  <h2>Home and on the go</h2>
+  <div class="list">
+      <a class="row" href="https://www.etsy.com/listing/4627537397" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/owala-handle.jpg" alt="Carry handle for Owala FreeSip 24 oz" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/edeab7/8943043248/il_794xN.8943043248_ig36.jpg'"></div>
+        <div class="rt"><h3>Carry handle for Owala FreeSip 24 oz</h3><p>3D printed finger loop that clips onto your bottle. Pick your color.</p></div>
+        <div class="rp"><span class="price">$12.99</span><span class="view">View on Etsy</span></div>
+      </a>
+      <a class="row" href="https://www.etsy.com/listing/4588706488" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/lovesac-tray.jpg" alt="Lovesac Sactional armrest tray" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/963dfa/8626831680/il_794xN.8626831680_aqa0.jpg'"></div>
+        <div class="rt"><h3>Lovesac Sactional armrest tray</h3><p>Couch cup holder and remote organizer that rests on the arm of your Sactional.</p></div>
+        <div class="rp"><span class="price">$9.99</span><span class="view">View on Etsy</span></div>
+      </a>
+      <a class="row" href="https://www.etsy.com/listing/4593348275" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/wifi-coaster.jpg" alt="NFC WiFi coaster sign" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/11d95a/8517350701/il_794xN.8517350701_467s.jpg'"></div>
+        <div class="rt"><h3>NFC WiFi coaster sign</h3><p>Guests tap their phone to the coaster to join your WiFi. 3D printed.</p></div>
+        <div class="rp"><span class="price">$6.99</span><span class="view">View on Etsy</span></div>
+      </a>
+      <a class="row" href="https://www.etsy.com/listing/4591279762" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/wifi-sign.jpg" alt="Custom guest WiFi sign with QR code" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/0038f5/8644739270/il_794xN.8644739270_6lhl.jpg'"></div>
+        <div class="rt"><h3>Custom guest WiFi sign with QR code</h3><p>Scan-to-connect display for the guest room, a housewarming gift or an Airbnb.</p></div>
+        <div class="rp"><span class="price">$9.99</span><span class="view">View on Etsy</span></div>
+      </a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Straight from buyers</h2>
+  <div class="reviews">
+    <figure><blockquote>Just as described! Fit perfectly in my vehicle! Quick shipping too!</blockquote><figcaption>Norma, Etsy buyer, September 2026</figcaption></figure>
+    <figure><blockquote>As advertised, fits great, fast shipping.</blockquote><figcaption>William, Etsy buyer, October 2026</figcaption></figure>
+    <figure><blockquote>All of the little stuff I can never find is now at my fingertips.</blockquote><figcaption>Valerie, Etsy buyer, July 2026</figcaption></figure>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap">
+  <h2>Every order ships from our Etsy shop</h2>
+  <a class="btn" href="https://www.etsy.com/shop/KineticForms" target="_blank" rel="noopener">Shop on Etsy</a>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <span>Copyright 2026 Kinetic Forms. North Liberty, Iowa.</span>
+  <span>Not affiliated with Toyota, Lexus, Tesla, Owala or Lovesac.</span>
+</div></footer>
+
+</body>
+</html>
