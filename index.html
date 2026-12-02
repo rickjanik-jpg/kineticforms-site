@@ -78,6 +78,34 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:26px;padding-bottom:26px}
 @media (max-width:600px){.feat{padding:20px}.row .ph{flex-basis:100%;width:100%}dt{flex-basis:80px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Softer, rounder look */
+:root{--r:22px}
+body{background:radial-gradient(1200px 600px at 85% -10%,rgba(255,90,31,.16),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(255,122,69,.08),transparent 60%),var(--bg);background-attachment:fixed}
+header{background:rgba(14,15,18,.8);backdrop-filter:blur(10px);position:sticky;top:0;z-index:10}
+.btn{border-radius:999px;box-shadow:0 8px 24px rgba(255,90,31,.28);transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,90,31,.4)}
+.btn.ghost{box-shadow:none}
+.eyebrow{display:inline-block;align-self:flex-start;background:rgba(255,90,31,.14);color:var(--accent2);padding:6px 16px;border-radius:999px;font-size:15px}
+.ph{border-radius:var(--r)}
+.hero .ph{border-radius:32px;box-shadow:0 30px 80px rgba(255,90,31,.28),0 0 0 1px rgba(255,255,255,.06);margin:0}
+.stats{background:none}
+.stats .pill{background:linear-gradient(120deg,#ff5a1f,#ff7a45);color:#0e0f12;border-radius:28px;padding:20px 32px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.06em;box-shadow:0 16px 40px rgba(255,90,31,.2)}
+.stats .wrap{display:block;padding-top:0;padding-bottom:0}
+.feat{border-radius:32px;background:linear-gradient(150deg,#1d2026,#14161a);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dl{border-radius:0}
+.row{border-radius:var(--r);background:linear-gradient(150deg,#1b1e24,#14161a);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.row:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(255,90,31,.16)}
+.row .ph{border-radius:16px}
+.price{background:rgba(255,90,31,.14);color:var(--text);padding:2px 16px;border-radius:999px}
+.bigprice{background:rgba(255,90,31,.14);padding:0 22px;border-radius:999px}
+figure{border-top:0;border-radius:var(--r);background:linear-gradient(150deg,#1b1e24,#14161a);border:1px solid var(--line);position:relative;overflow:hidden}
+figure::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--accent)}
+figure blockquote,figure figcaption{padding-left:8px}
+.band{background:none;margin-top:64px}
+.band .wrap{display:block;padding-top:0;padding-bottom:0}
+.band .box{background:linear-gradient(120deg,#ff5a1f,#ff7a45);color:#0e0f12;border-radius:32px;padding:48px 40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;box-shadow:0 20px 60px rgba(255,90,31,.25)}
+footer{margin-top:64px}
 </style>
 </head>
 <body>
@@ -107,7 +135,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
   <div class="pic"><div class="ph"><img src="images/tray.jpg" alt="Console organizer tray for the Toyota Land Cruiser Prado 250 and Lexus GX550" loading="lazy" onerror="this.onerror=null;this.src='https://i.etsystatic.com/39850874/r/il/316478/7859596428/il_794xN.7859596428_dk6j.jpg'"></div></div>
 </div>
 
-<div class="stats"><div class="wrap"><span>5.0 rated on Etsy</span><span>31 sales</span><span>Made in Iowa</span><span>30-day returns on the Prado tray</span></div></div>
+<div class="stats"><div class="wrap"><div class="pill"><span>5.0 rated on Etsy</span><span>31 sales</span><span>Made in Iowa</span><span>30-day returns on the Prado tray</span></div></div></div>
 
 <section id="featured"><div class="wrap">
   <div class="feat">
@@ -194,10 +222,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
   </div>
 </div></section>
 
-<div class="band"><div class="wrap">
+<div class="band"><div class="wrap"><div class="box">
   <h2>Every order ships from our Etsy shop</h2>
   <a class="btn" href="https://www.etsy.com/shop/KineticForms" target="_blank" rel="noopener">Shop on Etsy</a>
-</div></div>
+</div></div></div>
 </main>
 
 <footer><div class="wrap">
